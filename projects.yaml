@@ -406,6 +406,10 @@ projects:
         - *module_if
         - *module_hic_lpc11u35
         - records/board/lpc824xpresso.yaml
+    lpc11u35_ae_lpc11u35_mb_if:
+        - *module_if
+        - *module_hic_lpc11u35
+        - records/board/ae_lpc11u35_mb.yaml
     lpc11u35_mini_iot_lpc54018_if:
         - *module_if
         - *module_hic_lpc11u35

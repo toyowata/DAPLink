@@ -1,0 +1,11 @@
+common:
+    macros:
+        - IO_CONFIG_OVERRIDE
+        - MSC_LED_DEF=GPIO_LED_ON
+    includes:
+        - source/board/override_ae_lpc11u35_mb/
+    sources:
+        board:
+            - source/board/ae_lpc11u35_mb.c
+        family:
+            - source/family/nxp/lpc11u35/target.c
