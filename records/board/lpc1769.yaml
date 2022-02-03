@@ -1,0 +1,8 @@
+common:
+    macros:
+        - HID_LED_DEF=GPIO_LED_ON
+    sources:
+        board:
+            - source/board/lpc1769.c
+        family:
+            - source/family/nxp/lpc1768/target.c

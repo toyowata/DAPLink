@@ -362,6 +362,10 @@ projects:
         - *module_if
         - *module_hic_lpc11u35
         - records/board/archpro.yaml
+    lpc11u35_lpc1769_if:
+        - *module_if
+        - *module_hic_lpc11u35
+        - records/board/lpc1769.yaml
     lpc11u35_blueninja_if:
         - *module_if
         - *module_hic_lpc11u35
