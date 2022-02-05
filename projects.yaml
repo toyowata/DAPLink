@@ -362,10 +362,10 @@ projects:
         - *module_if
         - *module_hic_lpc11u35
         - records/board/archpro.yaml
-    lpc11u35_lpc1769_if:
+    lpc11u35_lpc1769xpresso_if:
         - *module_if
         - *module_hic_lpc11u35
-        - records/board/lpc1769.yaml
+        - records/board/lpc1769xpresso.yaml
     lpc11u35_blueninja_if:
         - *module_if
         - *module_hic_lpc11u35
@@ -493,6 +493,10 @@ projects:
         - *module_if
         - *module_hic_lpc4322
         - records/board/mimxrt1170_evk_qspi.yaml
+    lpc4322_lpc1549xpresso_if:
+        - *module_if
+        - *module_hic_lpc4322
+        - records/board/lpc1549xpresso.yaml
     lpc55s69_mculink_bl:
         - *module_bl
         - records/hic_hal/lpc55s69.yaml

@@ -1,6 +1,6 @@
 /**
  * @file    LPC1769.c
- * @brief   board ID for the LPC1769 board
+ * @brief   board ID for the LPCXpresso1769 board
  *
  * DAPLink Interface Firmware
  * Copyright (c) 2009-2022, ARM Limited, All Rights Reserved
@@ -28,5 +28,5 @@ const board_info_t g_board_info = {
     .family_id = kStub_HWReset_FamilyID,
     .target_cfg = &target_device,
     .board_vendor = "Custom board",
-    .board_name = "LPC1769",
+    .board_name = "LPCXpresso1769",
 };

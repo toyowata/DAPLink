@@ -1,0 +1,8 @@
+common:
+    macros:
+            - SWO_UART=1
+    sources:
+        board:
+            - source/board/lpc1549xpresso.c
+        family:
+            - source/family/nxp/lpc1549/target.c
