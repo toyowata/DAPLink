@@ -497,6 +497,10 @@ projects:
         - *module_if
         - *module_hic_lpc4322
         - records/board/lpc1549xpresso.yaml
+    lpc4322_lpc11u68xpresso_if:
+        - *module_if
+        - *module_hic_lpc4322
+        - records/board/lpc11u68xpresso.yaml
     lpc55s69_mculink_bl:
         - *module_bl
         - records/hic_hal/lpc55s69.yaml
