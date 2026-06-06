@@ -622,7 +622,10 @@ projects:
         - *module_if
         - *module_hic_stm32f103xb
         - records/board/ublox_evk_odin_w2.yaml
-
+    lpc11u35_lpc11u35_if:
+        - *module_if
+        - *module_hic_lpc11u35
+        - records/board/lpc11u35.yaml
 
     # Test projects
     lpc55s69_nrf52840dk_test_if:

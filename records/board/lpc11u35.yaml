@@ -1,0 +1,11 @@
+common:
+    macros:
+        - MSC_LED_DEF=GPIO_LED_ON
+        - HID_LED_DEF=GPIO_LED_ON
+        - USB_PROD_STR="LPC11U35 CMSIS-DAP"
+        - CDC_ACM_DEFAULT_BAUDRATE=115200
+    sources:
+        board:
+            - source/board/lpc11u35.c
+        family:
+            - source/family/nxp/lpc11u35/target.c
